@@ -11,10 +11,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "36",
     "depth": "21",
-    "weight": "2,4",
+    "weight": "2.4",
     "volume": "35",
     "price": "299.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Saigon",
@@ -26,10 +26,10 @@ export const products: Product[] = [
     "height": "66",
     "width": "45",
     "depth": "24",
-    "weight": "3,1",
+    "weight": "3.1",
     "volume": "60",
     "price": "369.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Saigon",
@@ -41,10 +41,10 @@ export const products: Product[] = [
     "height": "76",
     "width": "49",
     "depth": "30+4",
-    "weight": "4,3",
+    "weight": "4.3",
     "volume": "100",
     "price": "499.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Saigon",
@@ -56,10 +56,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "36",
     "depth": "21",
-    "weight": "2,4",
+    "weight": "2.4",
     "volume": "35",
     "price": "299.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Saigon",
@@ -71,10 +71,10 @@ export const products: Product[] = [
     "height": "66",
     "width": "45",
     "depth": "24",
-    "weight": "3,1",
+    "weight": "3.1",
     "volume": "60",
     "price": "369.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Saigon",
@@ -86,10 +86,10 @@ export const products: Product[] = [
     "height": "76",
     "width": "49",
     "depth": "30+4",
-    "weight": "4,3",
+    "weight": "4.3",
     "volume": "100",
     "price": "499.90",
-    "specialSetPrice": "499.90"
+    "specialSetPrice": "499.90",
   },
   {
     "name": "Kholby",
@@ -98,13 +98,13 @@ export const products: Product[] = [
     "barcode": "615764658925",
     "colorCode": "099",
     "color": "Rose gold",
-    "height": "56,5",
+    "height": "56.5",
     "width": "37.5",
     "depth": "24",
-    "weight": "2,68",
-    "volume": "37,4",
+    "weight": "2.68",
+    "volume": "37.4",
     "price": "329.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Kholby",
@@ -116,10 +116,10 @@ export const products: Product[] = [
     "height": "67",
     "width": "43",
     "depth": "26",
-    "weight": "3,12",
+    "weight": "3.12",
     "volume": "61",
     "price": "429.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Kholby",
@@ -131,10 +131,10 @@ export const products: Product[] = [
     "height": "76",
     "width": "49",
     "depth": "30",
-    "weight": "4,05",
-    "volume": "94,5",
+    "weight": "4.05",
+    "volume": "94.5",
     "price": "579.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Kholby",
@@ -143,13 +143,13 @@ export const products: Product[] = [
     "barcode": "615764658895",
     "colorCode": "305",
     "color": "Apple green",
-    "height": "56,5",
+    "height": "56.5",
     "width": "37.5",
     "depth": "24",
-    "weight": "2,68",
-    "volume": "37,4",
+    "weight": "2.68",
+    "volume": "37.4",
     "price": "329.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Kholby",
@@ -161,10 +161,10 @@ export const products: Product[] = [
     "height": "67",
     "width": "43",
     "depth": "26",
-    "weight": "3,12",
+    "weight": "3.12",
     "volume": "61",
     "price": "429.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Kholby",
@@ -176,10 +176,10 @@ export const products: Product[] = [
     "height": "76",
     "width": "49",
     "depth": "30",
-    "weight": "4,05",
-    "volume": "94,5",
+    "weight": "4.05",
+    "volume": "94.5",
     "price": "579.90",
-    "specialSetPrice": "599.90"
+    "specialSetPrice": "599.90",
   },
   {
     "name": "Dover",
@@ -193,7 +193,7 @@ export const products: Product[] = [
     "depth": "23",
     "weight": "3",
     "volume": "43",
-    "price": "279.90"
+    "price": "279.90",
   },
   {
     "name": "Dover",
@@ -205,9 +205,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "42",
     "depth": "26",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "63",
-    "price": "329.90"
+    "price": "329.90",
   },
   {
     "name": "Dover",
@@ -221,7 +221,7 @@ export const products: Product[] = [
     "depth": "28",
     "weight": "4",
     "volume": "105",
-    "price": "389.90"
+    "price": "389.90",
   },
   {
     "name": "Dover",
@@ -235,7 +235,7 @@ export const products: Product[] = [
     "depth": "23",
     "weight": "3",
     "volume": "43",
-    "price": "279.90"
+    "price": "279.90",
   },
   {
     "name": "Dover",
@@ -247,9 +247,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "42",
     "depth": "26",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "63",
-    "price": "329.90"
+    "price": "329.90",
   },
   {
     "name": "Dover",
@@ -263,7 +263,7 @@ export const products: Product[] = [
     "depth": "28",
     "weight": "4",
     "volume": "105",
-    "price": "389.90"
+    "price": "389.90",
   },
   {
     "name": "Dover",
@@ -277,7 +277,7 @@ export const products: Product[] = [
     "depth": "23",
     "weight": "3",
     "volume": "43",
-    "price": "279.90"
+    "price": "279.90",
   },
   {
     "name": "Dover",
@@ -289,9 +289,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "42",
     "depth": "26",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "63",
-    "price": "329.90"
+    "price": "329.90",
   },
   {
     "name": "Dover",
@@ -305,7 +305,7 @@ export const products: Product[] = [
     "depth": "28",
     "weight": "4",
     "volume": "105",
-    "price": "389.90"
+    "price": "389.90",
   },
   {
     "name": "Oakland",
@@ -316,9 +316,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "649.00"
+    "price": "649.00",
   },
   {
     "name": "Oakland",
@@ -329,9 +329,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-84",
-    "price": "799.00"
+    "price": "799.00",
   },
   {
     "name": "Oakland",
@@ -342,9 +342,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "1099.00"
+    "price": "1099.00",
   },
   {
     "name": "Oakland",
@@ -355,9 +355,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "649.00"
+    "price": "649.00",
   },
   {
     "name": "Oakland",
@@ -368,9 +368,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-84",
-    "price": "799.00"
+    "price": "799.00",
   },
   {
     "name": "Oakland",
@@ -381,9 +381,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "1099.00"
+    "price": "1099.00",
   },
   {
     "name": "Oakland",
@@ -394,9 +394,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "649.00"
+    "price": "649.00",
   },
   {
     "name": "Oakland",
@@ -407,9 +407,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-84",
-    "price": "799.00"
+    "price": "799.00",
   },
   {
     "name": "Oakland",
@@ -420,9 +420,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "1099.00"
+    "price": "1099.00",
   },
   {
     "name": "Bend",
@@ -433,9 +433,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "39",
     "depth": "25",
-    "weight": "2,4",
+    "weight": "2.4",
     "volume": "42",
-    "price": "599.00"
+    "price": "599.00",
   },
   {
     "name": "Bend",
@@ -446,9 +446,9 @@ export const products: Product[] = [
     "height": "67",
     "width": "46",
     "depth": "25",
-    "weight": "2,9",
+    "weight": "2.9",
     "volume": "77",
-    "price": "749.00"
+    "price": "749.00",
   },
   {
     "name": "Bend",
@@ -459,9 +459,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "51",
     "depth": "29",
-    "weight": "3,3",
+    "weight": "3.3",
     "volume": "105",
-    "price": "999.00"
+    "price": "999.00",
   },
   {
     "name": "Bend",
@@ -472,9 +472,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "39",
     "depth": "25",
-    "weight": "2,4",
+    "weight": "2.4",
     "volume": "42",
-    "price": "599.00"
+    "price": "599.00",
   },
   {
     "name": "Bend",
@@ -485,9 +485,9 @@ export const products: Product[] = [
     "height": "67",
     "width": "46",
     "depth": "25",
-    "weight": "2,9",
+    "weight": "2.9",
     "volume": "77",
-    "price": "749.00"
+    "price": "749.00",
   },
   {
     "name": "Bend",
@@ -498,9 +498,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "51",
     "depth": "29",
-    "weight": "3,3",
+    "weight": "3.3",
     "volume": "105",
-    "price": "999.00"
+    "price": "999.00",
   },
   {
     "name": "Marshmallow",
@@ -512,9 +512,9 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "24",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "45",
-    "price": "469.00"
+    "price": "469.00",
   },
   {
     "name": "Marshmallow",
@@ -526,9 +526,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "49",
     "depth": "27",
-    "weight": "3,85",
+    "weight": "3.85",
     "volume": "69",
-    "price": "499.00"
+    "price": "499.00",
   },
   {
     "name": "Marshmallow",
@@ -540,9 +540,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "51",
     "depth": "32",
-    "weight": "4,55",
+    "weight": "4.55",
     "volume": "92",
-    "price": "699.00"
+    "price": "699.00",
   },
   {
     "name": "Marshmallow",
@@ -554,9 +554,9 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "24",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "45",
-    "price": "469.00"
+    "price": "469.00",
   },
   {
     "name": "Marshmallow",
@@ -568,9 +568,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "49",
     "depth": "27",
-    "weight": "3,85",
+    "weight": "3.85",
     "volume": "69",
-    "price": "499.00"
+    "price": "499.00",
   },
   {
     "name": "Marshmallow",
@@ -582,9 +582,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "51",
     "depth": "32",
-    "weight": "4,55",
+    "weight": "4.55",
     "volume": "92",
-    "price": "699.00"
+    "price": "699.00",
   },
   {
     "name": "Marshmallow",
@@ -596,9 +596,9 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "24",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "45",
-    "price": "469.00"
+    "price": "469.00",
   },
   {
     "name": "Marshmallow",
@@ -610,9 +610,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "49",
     "depth": "27",
-    "weight": "3,85",
+    "weight": "3.85",
     "volume": "69",
-    "price": "499.00"
+    "price": "499.00",
   },
   {
     "name": "Marshmallow",
@@ -624,9 +624,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "51",
     "depth": "32",
-    "weight": "4,55",
+    "weight": "4.55",
     "volume": "92",
-    "price": "699.00"
+    "price": "699.00",
   },
   {
     "name": "Ibiza",
@@ -637,9 +637,9 @@ export const products: Product[] = [
     "height": "45",
     "width": "45",
     "depth": "20",
-    "weight": "2,1",
+    "weight": "2.1",
     "volume": "29",
-    "price": "399.00"
+    "price": "399.00",
   },
   {
     "name": "Ibiza",
@@ -650,9 +650,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "38",
     "depth": "22-25",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "46",
-    "price": "499.00"
+    "price": "499.00",
   },
   {
     "name": "Ibiza",
@@ -663,9 +663,9 @@ export const products: Product[] = [
     "height": "65",
     "width": "44",
     "depth": "27-30",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "78",
-    "price": "699.00"
+    "price": "699.00",
   },
   {
     "name": "Ibiza",
@@ -676,9 +676,9 @@ export const products: Product[] = [
     "height": "74",
     "width": "48",
     "depth": "32-35",
-    "weight": "4,3",
+    "weight": "4.3",
     "volume": "110",
-    "price": "899.00"
+    "price": "899.00",
   },
   {
     "name": "Ibiza",
@@ -689,9 +689,9 @@ export const products: Product[] = [
     "height": "45",
     "width": "36",
     "depth": "20",
-    "weight": "2,1",
+    "weight": "2.1",
     "volume": "29",
-    "price": "399.00"
+    "price": "399.00",
   },
   {
     "name": "Ibiza",
@@ -702,9 +702,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "38",
     "depth": "22-25",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "46",
-    "price": "499.00"
+    "price": "499.00",
   },
   {
     "name": "Ibiza",
@@ -715,9 +715,9 @@ export const products: Product[] = [
     "height": "65",
     "width": "44",
     "depth": "27-30",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "78",
-    "price": "699.00"
+    "price": "699.00",
   },
   {
     "name": "Ibiza",
@@ -728,9 +728,9 @@ export const products: Product[] = [
     "height": "74",
     "width": "48",
     "depth": "32-35",
-    "weight": "4,3",
+    "weight": "4.3",
     "volume": "110",
-    "price": "899.00"
+    "price": "899.00",
   },
   {
     "name": "Lava",
@@ -741,9 +741,9 @@ export const products: Product[] = [
     "height": "75",
     "width": "49",
     "depth": "27",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "40-48",
-    "price": "510.00"
+    "price": "510.00",
   },
   {
     "name": "Lava",
@@ -754,9 +754,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "26-30",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "70-80",
-    "price": "610.00"
+    "price": "610.00",
   },
   {
     "name": "Lava",
@@ -767,9 +767,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "38",
     "depth": "21-25",
-    "weight": "3,9",
+    "weight": "3.9",
     "volume": "92",
-    "price": "710.00"
+    "price": "710.00",
   },
   {
     "name": "Lava",
@@ -780,9 +780,9 @@ export const products: Product[] = [
     "height": "75",
     "width": "49",
     "depth": "27",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "40-48",
-    "price": "510.00"
+    "price": "510.00",
   },
   {
     "name": "Lava",
@@ -793,9 +793,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "26-30",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "70-80",
-    "price": "610.00"
+    "price": "610.00",
   },
   {
     "name": "Lava",
@@ -806,9 +806,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "38",
     "depth": "21-25",
-    "weight": "3,9",
+    "weight": "3.9",
     "volume": "92",
-    "price": "710.00"
+    "price": "710.00",
   },
   {
     "name": "Oregon",
@@ -819,9 +819,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "35",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "29",
-    "price": "449.00"
+    "price": "449.00",
   },
   {
     "name": "Oregon",
@@ -832,9 +832,9 @@ export const products: Product[] = [
     "height": "68",
     "width": "43",
     "depth": "25",
-    "weight": "3,3",
+    "weight": "3.3",
     "volume": "46",
-    "price": "599.00"
+    "price": "599.00",
   },
   {
     "name": "Oregon",
@@ -845,9 +845,9 @@ export const products: Product[] = [
     "height": "78",
     "width": "48",
     "depth": "29",
-    "weight": "4,1",
+    "weight": "4.1",
     "volume": "103-113",
-    "price": "799.00"
+    "price": "799.00",
   },
   {
     "name": "Oregon",
@@ -860,7 +860,7 @@ export const products: Product[] = [
     "depth": "33",
     "weight": "5",
     "volume": "146",
-    "price": "999.00"
+    "price": "999.00",
   },
   {
     "name": "Tortuga",
@@ -869,12 +869,12 @@ export const products: Product[] = [
     "barcode": "615764662120",
     "colorCode": "010",
     "color": "Black",
-    "height": "56,5",
+    "height": "56.5",
     "width": "40",
-    "depth": "25-27,5",
+    "depth": "25-27.5",
     "weight": "3",
     "volume": "50",
-    "price": "399.90"
+    "price": "399.90",
   },
   {
     "name": "Tortuga",
@@ -883,12 +883,12 @@ export const products: Product[] = [
     "barcode": "615764662137",
     "colorCode": "010",
     "color": "Black",
-    "height": "66,5",
+    "height": "66.5",
     "width": "45.5",
     "depth": "27",
-    "weight": "3,3",
+    "weight": "3.3",
     "volume": "69",
-    "price": "499.90"
+    "price": "499.90",
   },
   {
     "name": "Tortuga",
@@ -900,9 +900,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "52",
     "depth": "31",
-    "weight": "4,1",
+    "weight": "4.1",
     "volume": "108",
-    "price": "599.90"
+    "price": "599.90",
   },
   {
     "name": "Tortuga",
@@ -911,12 +911,12 @@ export const products: Product[] = [
     "barcode": "615764662151",
     "colorCode": "100",
     "color": "White",
-    "height": "56,5",
+    "height": "56.5",
     "width": "40",
-    "depth": "25-27,5",
+    "depth": "25-27.5",
     "weight": "3",
     "volume": "50",
-    "price": "399.90"
+    "price": "399.90",
   },
   {
     "name": "Tortuga",
@@ -925,12 +925,12 @@ export const products: Product[] = [
     "barcode": "615764662168",
     "colorCode": "100",
     "color": "White",
-    "height": "66,5",
+    "height": "66.5",
     "width": "45.5",
     "depth": "27",
-    "weight": "3,3",
+    "weight": "3.3",
     "volume": "69",
-    "price": "499.90"
+    "price": "499.90",
   },
   {
     "name": "Tortuga",
@@ -942,9 +942,9 @@ export const products: Product[] = [
     "height": "77",
     "width": "52",
     "depth": "31",
-    "weight": "4,1",
+    "weight": "4.1",
     "volume": "108",
-    "price": "599.90"
+    "price": "599.90",
   },
   {
     "name": "Corfu",
@@ -956,10 +956,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Corfu",
@@ -971,10 +971,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Corfu",
@@ -986,10 +986,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Corfu",
@@ -1001,10 +1001,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Corfu",
@@ -1016,10 +1016,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Corfu",
@@ -1031,10 +1031,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "37",
     "depth": "21",
-    "weight": "2,5",
+    "weight": "2.5",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "99.90"
+    "specialPrice": "99.90",
   },
   {
     "name": "Chicago",
@@ -1046,10 +1046,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "38",
     "depth": "21",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "149.90"
+    "specialPrice": "149.90",
   },
   {
     "name": "Chicago",
@@ -1061,10 +1061,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "38",
     "depth": "21",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "40",
     "price": "299.90",
-    "specialPrice": "149.90"
+    "specialPrice": "149.90",
   },
   {
     "name": "Kansas",
@@ -1076,10 +1076,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "38",
     "depth": "21",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "45",
     "price": "299.90",
-    "specialPrice": "149.90"
+    "specialPrice": "149.90",
   },
   {
     "name": "Kansas",
@@ -1091,10 +1091,10 @@ export const products: Product[] = [
     "height": "56",
     "width": "38",
     "depth": "21",
-    "weight": "2,6",
+    "weight": "2.6",
     "volume": "45",
     "price": "299.90",
-    "specialPrice": "149.90"
+    "specialPrice": "149.90",
   },
   {
     "name": "Seaside",
@@ -1105,9 +1105,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23-25",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "449.90"
+    "price": "449.90",
   },
   {
     "name": "Seaside",
@@ -1118,9 +1118,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29-32",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-85",
-    "price": "549.90"
+    "price": "549.90",
   },
   {
     "name": "Seaside",
@@ -1131,9 +1131,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "699.90"
+    "price": "699.90",
   },
   {
     "name": "Seaside",
@@ -1144,9 +1144,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23-25",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "449.90"
+    "price": "449.90",
   },
   {
     "name": "Seaside",
@@ -1157,9 +1157,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29-32",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-85",
-    "price": "549.90"
+    "price": "549.90",
   },
   {
     "name": "Seaside",
@@ -1170,9 +1170,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "699.90"
+    "price": "699.90",
   },
   {
     "name": "Seaside",
@@ -1183,9 +1183,9 @@ export const products: Product[] = [
     "height": "55",
     "width": "40",
     "depth": "23-25",
-    "weight": "2,7",
+    "weight": "2.7",
     "volume": "44-49",
-    "price": "449.90"
+    "price": "449.90",
   },
   {
     "name": "Seaside",
@@ -1196,9 +1196,9 @@ export const products: Product[] = [
     "height": "66",
     "width": "44",
     "depth": "29-32",
-    "weight": "3,4",
+    "weight": "3.4",
     "volume": "76-85",
-    "price": "549.90"
+    "price": "549.90",
   },
   {
     "name": "Seaside",
@@ -1209,9 +1209,9 @@ export const products: Product[] = [
     "height": "76",
     "width": "50",
     "depth": "32",
-    "weight": "3,6",
+    "weight": "3.6",
     "volume": "109",
-    "price": "699.90"
+    "price": "699.90",
   },
   {
     "name": "Gearheart",
@@ -1222,9 +1222,9 @@ export const products: Product[] = [
     "height": "54",
     "width": "34",
     "depth": "23",
-    "weight": "2,9",
+    "weight": "2.9",
     "volume": "40-44",
-    "price": "499.90"
+    "price": "499.90",
   },
   {
     "name": "Gearheart",
@@ -1235,9 +1235,9 @@ export const products: Product[] = [
     "height": "64",
     "width": "43",
     "depth": "26-39",
-    "weight": "3,5",
+    "weight": "3.5",
     "volume": "68-75",
-    "price": "599.90"
+    "price": "599.90",
   },
   {
     "name": "Gearheart",
@@ -1248,9 +1248,9 @@ export const products: Product[] = [
     "height": "75",
     "width": "50",
     "depth": "31-34",
-    "weight": "4,8",
+    "weight": "4.8",
     "volume": "108-118",
-    "price": "899.90"
+    "price": "899.90",
   },
   {
     "name": "Gearheart",
@@ -1261,9 +1261,9 @@ export const products: Product[] = [
     "height": "54",
     "width": "34",
     "depth": "23",
-    "weight": "2,9",
+    "weight": "2.9",
     "volume": "40-44",
-    "price": "499.90"
+    "price": "499.90",
   },
   {
     "name": "Gearheart",
@@ -1274,9 +1274,9 @@ export const products: Product[] = [
     "height": "64",
     "width": "43",
     "depth": "26-39",
-    "weight": "3,5",
+    "weight": "3.5",
     "volume": "68-75",
-    "price": "599.90"
+    "price": "599.90",
   },
   {
     "name": "Gearheart",
@@ -1287,8 +1287,92 @@ export const products: Product[] = [
     "height": "75",
     "width": "50",
     "depth": "31-34",
-    "weight": "4,8",
+    "weight": "4.8",
     "volume": "108-118",
-    "price": "899.90"
+    "price": "899.90",
+  },
+  {
+    "name": "Luma",
+    "size": "20",
+    "article": "200602",
+    "barcode": "",
+    "colorCode": "334",
+    "color": "Pink",
+    "height": "54.5",
+    "width": "37",
+    "depth": "21",
+    "weight": "1.9",
+    "volume": "35",
+    "price": "499.90",
+  },
+  {
+    "name": "Luma",
+    "size": "24",
+    "article": "200603",
+    "barcode": "",
+    "colorCode": "334",
+    "color": "Pink",
+    "height": "64.5",
+    "width": "43.5",
+    "depth": "23.7",
+    "weight": "2.65",
+    "volume": "60",
+    "price": "549.90",
+  },
+  {
+    "name": "Luma",
+    "size": "28",
+    "article": "200604",
+    "barcode": "",
+    "colorCode": "334",
+    "color": "Pink",
+    "height": "74.5",
+    "width": "47.5",
+    "depth": "27.5",
+    "weight": "3.25",
+    "volume": "87",
+    "price": "649.90",
+  },
+  {
+    "name": "Luma",
+    "size": "20",
+    "article": "200602",
+    "barcode": "",
+    "colorCode": "334",
+    "color": "Black",
+    "height": "54.5",
+    "width": "37",
+    "depth": "21",
+    "weight": "1.9",
+    "volume": "35",
+    "price": "499.90",
+  },
+  {
+    "name": "Luma",
+    "size": "24",
+    "article": "200603",
+    "barcode": "",
+    "colorCode": "334",
+    "color": "Black",
+    "height": "64.5",
+    "width": "43.5",
+    "depth": "23.7",
+    "weight": "2.65",
+    "volume": "60",
+    "price": "549.90",
+  },
+  {
+    "name": "Luma",
+    "size": "28",
+    "article": "200604",
+    "barcode": "",
+    "colorCode": "010",
+    "color": "Black",
+    "height": "74.5",
+    "width": "47.5",
+    "depth": "27.5",
+    "weight": "3.25",
+    "volume": "87",
+    "price": "649.90",
   },
 ];

@@ -7,10 +7,8 @@ import styles from "./ProductDetails.module.scss";
 import {
   setPrice as regularSetPrice,
   columbiaSetPrice as colSetPrice,
-  shvilimSetPrice as shvilSetPrice,
   extendedSetPrice as regularExtendedSetPrice,
   columbiaExtendedSetPrice as colExtendedSetPrice,
-  shvilimExtendedSetPrice as shvilExtendedSetPrice,
   products,
 } from "../../entities/product";
 import { getSetBarcode } from "../../shared/lib/getSetBarcode";
@@ -39,52 +37,17 @@ type DiscountMap = Record<string, number>;
  * shvilim = Ashkelon
  */
 
-const getTemporaryProductDiscount = (
-  product: Product,
-  store: Store,
-): number | undefined => {
-  const { name, size, specialPrice } = product;
+const getTemporaryProductDiscount = (product: Product): number | undefined => {
+  const { size, specialPrice } = product;
 
-  /*
-   * A fixed special price always has priority
-   * over temporary percentage promotions.
-   */
   if (specialPrice !== undefined) {
     return undefined;
   }
 
-  /*
-   * Individual 24" suitcases currently receive 60%
-   * in both stores.
-   */
-  if (size === "24") {
-    return 0.6;
-  }
-
-  /*
-   * Ashkelon-only individual suitcase rules.
-   */
-  if (store === "shvilim") {
-    if (
-      size === "20" &&
-      (name === "Tortuga" || name === "Seaside" || name === "Gearheart")
-    ) {
-      return 0.3;
-    }
-
-    if (size === "17" || size === "20") {
-      return 0.5;
-    }
-  }
-
-  return undefined;
+  return size === "24" ? 0.6 : undefined;
 };
 
-const getTemporarySetDiscounts = (
-  name: Product["name"],
-  store: Store,
-  isExtended: boolean,
-): DiscountMap => {
+const getTemporarySetDiscounts = (isExtended: boolean): DiscountMap => {
   if (isExtended) {
     return {
       "17": 0.4,
@@ -95,40 +58,15 @@ const getTemporarySetDiscounts = (
     };
   }
 
-  if (store === "columbia") {
-    return {
-      "20": 0.4,
-      "24": 0.4,
-      "28": 0.4,
-    };
-  }
-
-  if (name === "Seaside" || name === "Gearheart") {
-    return {
-      "20": 0.4,
-      "24": 0.4,
-      "28": 0.4,
-    };
-  }
-
-  if (name === "Tortuga") {
-    return {
-      "20": 0.3,
-      "24": 0.6,
-      "28": 0.3,
-    };
-  }
-
   return {
-    "20": 0.5,
-    "24": 0.6,
-    "28": 0.3,
+    "20": 0.4,
+    "24": 0.4,
+    "28": 0.4,
   };
 };
 
 const getTemporarySetScheme = (
   name: Product["name"],
-  store: Store,
   isExtended: boolean,
 ): string | null => {
   if (isExtended) {
@@ -139,24 +77,11 @@ const getTemporarySetScheme = (
     return null;
   }
 
-  if (store === "columbia") {
-    return "40/40/40";
-  }
-
-  if (name === "Seaside" || name === "Gearheart") {
-    return "40/40/40";
-  }
-
-  if (name === "Tortuga") {
-    return "30/60/30";
-  }
-
-  return "30/60/50";
+  return "40/40/40";
 };
 
 const getTemporarySetPrice = (
   product: Product,
-  store: Store,
   isExtended: boolean,
 ): number | undefined => {
   const { name, color, colorCode } = product;
@@ -173,7 +98,7 @@ const getTemporarySetPrice = (
     return undefined;
   }
 
-  const discounts = getTemporarySetDiscounts(name, store, isExtended);
+  const discounts = getTemporarySetDiscounts(isExtended);
 
   const setProducts = sizes.map((setSize) => {
     const sameColorProduct = products.find(
@@ -260,9 +185,9 @@ export const ProductDetails = ({
 
   const [isBarcodeModalOpen, setIsBarcodeModalOpen] = useState(false);
 
-  const regularClubProductPrice = getProductPrice(product, store);
+  const regularClubProductPrice = getProductPrice(product, "columbia");
 
-  const temporaryProductDiscount = getTemporaryProductDiscount(product, store);
+  const temporaryProductDiscount = getTemporaryProductDiscount(product);
 
   /*
    * Only show the crossed-out old percentage and the new 60%
@@ -280,15 +205,11 @@ export const ProductDetails = ({
     : Number(price);
 
   /*
-   * Keep the old pricing tables as the fallback.
+   * Both stores currently use Ashdod club pricing as the fallback.
    */
-  const regularClubSetPrice =
-    store === "columbia" ? colSetPrice[name] : shvilSetPrice[name];
+  const regularClubSetPrice = colSetPrice[name];
 
-  const regularClubExtendedSetPrice =
-    store === "columbia"
-      ? colExtendedSetPrice[name]
-      : shvilExtendedSetPrice[name];
+  const regularClubExtendedSetPrice = colExtendedSetPrice[name];
 
   /*
    * Apply the temporary promotion only to sets that already
@@ -296,12 +217,12 @@ export const ProductDetails = ({
    */
   const temporarySetPrice =
     hasClub && regularClubSetPrice !== undefined
-      ? getTemporarySetPrice(product, store, false)
+      ? getTemporarySetPrice(product, false)
       : undefined;
 
   const temporaryExtendedSetPrice =
     hasClub && regularClubExtendedSetPrice !== undefined
-      ? getTemporarySetPrice(product, store, true)
+      ? getTemporarySetPrice(product, true)
       : undefined;
 
   const currentSetPrice = hasClub
@@ -318,11 +239,11 @@ export const ProductDetails = ({
     hasClub && temporaryExtendedSetPrice !== undefined;
 
   const setDiscountScheme = hasTemporarySetPrice
-    ? getTemporarySetScheme(name, store, false)
+    ? getTemporarySetScheme(name, false)
     : null;
 
   const extendedSetDiscountScheme = hasTemporaryExtendedSetPrice
-    ? getTemporarySetScheme(name, store, true)
+    ? getTemporarySetScheme(name, true)
     : null;
 
   /*
@@ -397,20 +318,7 @@ export const ProductDetails = ({
    * For temporary 24" promotion we'll visually cross it out
    * and show 60%.
    */
-  const hasThirtyPercentAshkelonDiscount =
-    store === "shvilim" &&
-    size === "20" &&
-    (name === "Tortuga" || name === "Seaside" || name === "Gearheart");
-
-  const clubDiscount = hasThirtyPercentAshkelonDiscount
-    ? "30%"
-    : store === "columbia"
-      ? size === "24"
-        ? "50%"
-        : "30%"
-      : size === "17" || size === "20" || size === "24"
-        ? "50%"
-        : "30%";
+  const clubDiscount = size === "24" ? "50%" : "30%";
 
   const [clubDiscountPrefix, clubDiscountSuffix] =
     t.suitcaseDiscount.split("{discount}");

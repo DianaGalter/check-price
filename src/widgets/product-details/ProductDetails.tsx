@@ -47,7 +47,10 @@ const getTemporaryProductDiscount = (product: Product): number | undefined => {
   return size === "24" ? 0.6 : undefined;
 };
 
-const getTemporarySetDiscounts = (isExtended: boolean): DiscountMap => {
+const getTemporarySetDiscounts = (
+  name: Product["name"],
+  isExtended: boolean,
+): DiscountMap => {
   if (isExtended) {
     return {
       "17": 0.4,
@@ -55,6 +58,14 @@ const getTemporarySetDiscounts = (isExtended: boolean): DiscountMap => {
       "24": 0.6,
       "28": 0.4,
       "32": 0.4,
+    };
+  }
+
+  if (name === "Luma") {
+    return {
+      "20": 0.3,
+      "24": 0.6,
+      "28": 0.3,
     };
   }
 
@@ -98,7 +109,7 @@ const getTemporarySetPrice = (
     return undefined;
   }
 
-  const discounts = getTemporarySetDiscounts(isExtended);
+  const discounts = getTemporarySetDiscounts(product.name, isExtended);
 
   const setProducts = sizes.map((setSize) => {
     const sameColorProduct = products.find(
